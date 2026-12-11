@@ -1,0 +1,9 @@
+torch>=2.0
+torchvision>=0.15
+numpy>=1.23
+scipy>=1.10
+pandas>=1.5
+PyYAML>=6.0
+tqdm>=4.65
+Pillow>=9.0
+clip @ git+https://github.com/openai/CLIP.git
